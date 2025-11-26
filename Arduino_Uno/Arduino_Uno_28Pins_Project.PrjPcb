@@ -1,0 +1,1523 @@
+﻿[Design]
+Version=1.0
+HierarchyMode=0
+ChannelRoomNamingStyle=0
+ReleasesFolder=
+ChannelDesignatorFormatString=$Component_$RoomName
+ChannelRoomLevelSeperator=_
+OpenOutputs=1
+ArchiveProject=0
+TimestampOutput=0
+SeparateFolders=0
+TemplateLocationPath=
+PinSwapBy_Netlabel=1
+PinSwapBy_Pin=1
+AllowPortNetNames=0
+AllowSheetEntryNetNames=1
+AppendSheetNumberToLocalNets=0
+NetlistSinglePinNets=0
+DefaultConfiguration=Sources
+UserID=0xFFFFFFFF
+DefaultPcbProtel=1
+DefaultPcbPcad=0
+ReorderDocumentsOnCompile=1
+NameNetsHierarchically=0
+PowerPortNamesTakePriority=0
+AutoSheetNumbering=1
+AutoCrossReferences=1
+NewIndexingOfSheetSymbols=1
+PushECOToAnnotationFile=1
+DItemRevisionGUID=
+ReportSuppressedErrorsInMessages=0
+FSMCodingStyle=eFMSDropDownList_OneProcess
+FSMEncodingStyle=eFMSDropDownList_OneHot
+IsProjectConflictPreventionWarningsEnabled=0
+ConstraintManagerFlow=0
+IsVirtualBomDocumentRemoved=0
+OutputPath=
+LogFolderPath=
+ManagedProjectGUID=
+IncludeDesignInRelease=0
+CrossRefSheetStyle=1
+CrossRefLocationStyle=1
+CrossRefPorts=3
+CrossRefCrossSheets=1
+CrossRefSheetEntries=0
+CrossRefFollowFromMainSettings=1
+
+[Preferences]
+PrefsVaultGUID=
+PrefsRevisionGUID=
+
+[Document1]
+DocumentPath=28Pins_Schematics.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=0
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=0
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=ZBVHRMVX
+
+[Document2]
+DocumentPath=28pins_Project_V1I1_PCB.PcbDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NQMGJVVN
+
+[Document3]
+DocumentPath=28Pins_Project_V1I1.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=WPUINKKX
+
+[Document4]
+DocumentPath=28Pins_Project_V1I1.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=VRDKITUB
+
+[Document5]
+DocumentPath=28pinsJobfile.OutJob
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[ProjectVariant1]
+UniqueId=a7db2e0c-a594-42f9-a2e6-95c6d8454bee
+Description=FIXED 5V
+AllowFabrication=0
+ParameterCount=0
+VariationCount=5
+Variation1=Designator=J3|UniqueId=\MBMEUEMR|Kind=1|AlternatePart=
+Variation2=Designator=R6|UniqueId=\VLAKWJJQ|Kind=1|AlternatePart=
+Variation3=Designator=JP3|UniqueId=\FFOKOPVG|Kind=1|AlternatePart=
+Variation4=Designator=LINK3|UniqueId=\IDQMVOKC|Kind=1|AlternatePart=
+Variation5=Designator=R17|UniqueId=\JQRQYOZD|Kind=1|AlternatePart=
+ParamVariationCount=0
+
+[ProjectVariant2]
+UniqueId=b37e51d3-9501-4db9-937c-e6386757c902
+Description=5V/3V3
+AllowFabrication=0
+ParameterCount=0
+VariationCount=8
+Variation1=Designator=Y1|UniqueId=\WYRXBKJJ|Kind=2|AlternatePart=|AltLibLink_LibIdentifierKind=Library Full Path|AltLibLink_LibraryIdentifier=E:\Arduino_Uno\Arduino_Uno\28Pins_Project_V1I1.SchLib|AltLibLink_SymbolReference=|AltLibLink_DesignItemID=ABM7-8.000MHZ-D2Y-T|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=28Pins_Project_V1I1.SchLib|AltLibLink_UseDBTableName=False|AltLibLink_DatabaseTableName=|AltLibLink_VaultGUID=|AltLibLink_ItemGUID=|AltLibLink_RevisionGUID=|AltLibLink_Footprint=ABM7_v1_1_BIG|AltLibLink_IsSameFootprint=True
+ParamVariation1=ParameterName=Case/Package|VariantValue=CSMD
+ParamDesignator1=Y1
+ParamVariation2=ParameterName=Category|VariantValue=Crystals
+ParamDesignator2=Y1
+ParamVariation3=ParameterName=China RoHS|VariantValue=Non-Compliant
+ParamDesignator3=Y1
+ParamVariation4=ParameterName=Comment|VariantValue=ABM7-8.000MHZ-D2Y-T
+ParamDesignator4=Y1
+ParamVariation5=ParameterName=Component Kind|VariantValue=Standard
+ParamDesignator5=Y1
+ParamVariation6=ParameterName=ComponentLink1Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-103053454.pdf?src-supplier=IHS
+ParamDesignator6=Y1
+ParamVariation7=ParameterName=ComponentLink1URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-103053454.pdf?src-supplier=IHS
+ParamDesignator7=Y1
+ParamVariation8=ParameterName=ComponentLink2Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-10672703.pdf?src-supplier=element14+APAC
+ParamDesignator8=Y1
+ParamVariation9=ParameterName=ComponentLink2URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-10672703.pdf?src-supplier=element14+APAC
+ParamDesignator9=Y1
+ParamVariation10=ParameterName=ComponentLink3Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8837364.pdf?src-supplier=Upverter
+ParamDesignator10=Y1
+ParamVariation11=ParameterName=ComponentLink3URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8837364.pdf?src-supplier=Upverter
+ParamDesignator11=Y1
+ParamVariation12=ParameterName=ComponentLink4Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8817375.pdf?src-supplier=Upverter
+ParamDesignator12=Y1
+ParamVariation13=ParameterName=ComponentLink4URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8817375.pdf?src-supplier=Upverter
+ParamDesignator13=Y1
+ParamVariation14=ParameterName=ComponentLink5Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8699803.pdf?src-supplier=Upverter
+ParamDesignator14=Y1
+ParamVariation15=ParameterName=ComponentLink5URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8699803.pdf?src-supplier=Upverter
+ParamDesignator15=Y1
+ParamVariation16=ParameterName=ComponentLink6Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8623263.pdf?src-supplier=Upverter
+ParamDesignator16=Y1
+ParamVariation17=ParameterName=ComponentLink6URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8623263.pdf?src-supplier=Upverter
+ParamDesignator17=Y1
+ParamVariation18=ParameterName=ComponentLink7Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8452219.pdf?src-supplier=Upverter
+ParamDesignator18=Y1
+ParamVariation19=ParameterName=ComponentLink7URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8452219.pdf?src-supplier=Upverter
+ParamDesignator19=Y1
+ParamVariation20=ParameterName=ComponentLink8Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8330406.pdf?src-supplier=Upverter
+ParamDesignator20=Y1
+ParamVariation21=ParameterName=ComponentLink8URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-8330406.pdf?src-supplier=Upverter
+ParamDesignator21=Y1
+ParamVariation22=ParameterName=ComponentLink9Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-5320088.pdf?src-supplier=Upverter
+ParamDesignator22=Y1
+ParamVariation23=ParameterName=ComponentLink9URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-5320088.pdf?src-supplier=Upverter
+ParamDesignator23=Y1
+ParamVariation24=ParameterName=ComponentLink10Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-15994676.pdf?src-supplier=Newark
+ParamDesignator24=Y1
+ParamVariation25=ParameterName=ComponentLink10URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-15994676.pdf?src-supplier=Newark
+ParamDesignator25=Y1
+ParamVariation26=ParameterName=ComponentLink11Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-157440075.pdf?src-supplier=Sager+Electronics
+ParamDesignator26=Y1
+ParamVariation27=ParameterName=ComponentLink11URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-157440075.pdf?src-supplier=Sager+Electronics
+ParamDesignator27=Y1
+ParamVariation28=ParameterName=ComponentLink12Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-155983073.pdf?src-supplier=Electro+Sonic
+ParamDesignator28=Y1
+ParamVariation29=ParameterName=ComponentLink12URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-155983073.pdf?src-supplier=Electro+Sonic
+ParamDesignator29=Y1
+ParamVariation30=ParameterName=ComponentLink13Description|VariantValue=https://sigma.octopart.com:443/141159867/technical_drawing/Abracon-ABM7-8.000MHZ-D2Y-T.pdf?src-supplier=Abracon+SCT
+ParamDesignator30=Y1
+ParamVariation31=ParameterName=ComponentLink13URL|VariantValue=https://sigma.octopart.com:443/141159867/technical_drawing/Abracon-ABM7-8.000MHZ-D2Y-T.pdf?src-supplier=Abracon+SCT
+ParamDesignator31=Y1
+ParamVariation32=ParameterName=ComponentLink14Description|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-12514944.pdf?src-supplier=Farnell
+ParamDesignator32=Y1
+ParamVariation33=ParameterName=ComponentLink14URL|VariantValue=https://datasheet.octopart.com:443/ABM7-8.000MHZ-D2Y-T-Abracon-datasheet-12514944.pdf?src-supplier=Farnell
+ParamDesignator33=Y1
+ParamVariation34=ParameterName=ComponentLink15Description|VariantValue=http://sigma.octopart.com:80/conflict_mineral_statement/Abracon-company-27.pdf?src-supplier=Compliance+Statements
+ParamDesignator34=Y1
+ParamVariation35=ParameterName=ComponentLink15URL|VariantValue=http://sigma.octopart.com:80/conflict_mineral_statement/Abracon-company-27.pdf?src-supplier=Compliance+Statements
+ParamDesignator35=Y1
+ParamVariation36=ParameterName=Composition|VariantValue=Ceramic
+ParamDesignator36=Y1
+ParamVariation37=ParameterName=Depth|VariantValue=3.5mm
+ParamDesignator37=Y1
+ParamVariation38=ParameterName=Description|VariantValue=Crystal 8MHz ±20ppm (Tol) ±30ppm (Stability) 18pF FUND 100Ohm 2-Pin Mini-CSMD T/R
+ParamDesignator38=Y1
+ParamVariation39=ParameterName=ESR (Equivalent Series Resistance)|VariantValue=100Ω
+ParamDesignator39=Y1
+ParamVariation40=ParameterName=Footprint|VariantValue=ABM7_v1_1_BIG
+ParamDesignator40=Y1
+ParamVariation41=ParameterName=Frequency|VariantValue=8MHz
+ParamDesignator41=Y1
+ParamVariation42=ParameterName=Frequency Stability|VariantValue=30ppm
+ParamDesignator42=Y1
+ParamVariation43=ParameterName=Frequency Tolerance|VariantValue=0.002%
+ParamDesignator43=Y1
+ParamVariation44=ParameterName=Height|VariantValue=1.4mm
+ParamDesignator44=Y1
+ParamVariation45=ParameterName=Ibis Model|VariantValue=
+ParamDesignator45=Y1
+ParamVariation46=ParameterName=Lead Free|VariantValue=Lead Free
+ParamDesignator46=Y1
+ParamVariation47=ParameterName=Length|VariantValue=6mm
+ParamDesignator47=Y1
+ParamVariation48=ParameterName=Library Reference|VariantValue=ABM7-8.000MHZ-D2Y-T
+ParamDesignator48=Y1
+ParamVariation49=ParameterName=Lifecycle Status|VariantValue=Production
+ParamDesignator49=Y1
+ParamVariation50=ParameterName=Load Capacitance|VariantValue=18pF
+ParamDesignator50=Y1
+ParamVariation51=ParameterName=Manufacturer|VariantValue=Abracon
+ParamDesignator51=Y1
+ParamVariation52=ParameterName=Manufacturer Part Number|VariantValue=ABM7-8.000MHZ-D2Y-T
+ParamDesignator52=Y1
+ParamVariation53=ParameterName=Max Operating Temperature|VariantValue=85°C
+ParamDesignator53=Y1
+ParamVariation54=ParameterName=Min Operating Temperature|VariantValue=-40°C
+ParamDesignator54=Y1
+ParamVariation55=ParameterName=Mount|VariantValue=Surface Mount
+ParamDesignator55=Y1
+ParamVariation56=ParameterName=Number of Pins|VariantValue=2
+ParamDesignator56=Y1
+ParamVariation57=ParameterName=PCB3D|VariantValue=
+ParamDesignator57=Y1
+ParamVariation58=ParameterName=Pin Info|VariantValue=
+ParamDesignator58=Y1
+ParamVariation59=ParameterName=Pricing|VariantValue=1=0.66, 10=0.573, 25=0.542, 50=0.5196, 100=0.4981, 250=0.47104, 500=0.45152 (USD)
+ParamDesignator59=Y1
+ParamVariation60=ParameterName=Radiation Hardening|VariantValue=No
+ParamDesignator60=Y1
+ParamVariation61=ParameterName=REACH SVHC|VariantValue=Yes
+ParamDesignator61=Y1
+ParamVariation62=ParameterName=RoHS|VariantValue=Compliant
+ParamDesignator62=Y1
+ParamVariation63=ParameterName=Schedule B|VariantValue=8541600025, 8541600025
+ParamDesignator63=Y1
+ParamVariation64=ParameterName=Series Resistance|VariantValue=100Ω
+ParamDesignator64=Y1
+ParamVariation65=ParameterName=Signal Integrity|VariantValue=
+ParamDesignator65=Y1
+ParamVariation66=ParameterName=Simulation|VariantValue=
+ParamDesignator66=Y1
+ParamVariation67=ParameterName=Stock|VariantValue=31944
+ParamDesignator67=Y1
+ParamVariation68=ParameterName=Supplier|VariantValue=DigiKey
+ParamDesignator68=Y1
+ParamVariation69=ParameterName=Supplier Part Number|VariantValue=535-9831-1-ND
+ParamDesignator69=Y1
+ParamVariation70=ParameterName=Termination|VariantValue=SMD/SMT
+ParamDesignator70=Y1
+ParamVariation71=ParameterName=Tolerance|VariantValue=0.002%
+ParamDesignator71=Y1
+ParamVariation72=ParameterName=Width|VariantValue=3.5mm
+ParamDesignator72=Y1
+Variation2=Designator=Y2|UniqueId=\WYFSUWLC|Kind=2|AlternatePart=|AltLibLink_LibIdentifierKind=Library Full Path|AltLibLink_LibraryIdentifier=E:\Arduino_Uno\Arduino_Uno\28Pins_Project_V1I1.SchLib|AltLibLink_SymbolReference=|AltLibLink_DesignItemID=ABM7-10.000MHZ-D2Y-T|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=28Pins_Project_V1I1.SchLib|AltLibLink_UseDBTableName=False|AltLibLink_DatabaseTableName=|AltLibLink_VaultGUID=|AltLibLink_ItemGUID=|AltLibLink_RevisionGUID=|AltLibLink_Footprint=ABM7_v1_1_BIG|AltLibLink_IsSameFootprint=True
+ParamVariation73=ParameterName=Case/Package|VariantValue=SMD/SMT
+ParamDesignator73=Y2
+ParamVariation74=ParameterName=Category|VariantValue=Crystals
+ParamDesignator74=Y2
+ParamVariation75=ParameterName=China RoHS|VariantValue=Non-Compliant
+ParamDesignator75=Y2
+ParamVariation76=ParameterName=Comment|VariantValue=ABM7-10.000MHZ-D2Y-T
+ParamDesignator76=Y2
+ParamVariation77=ParameterName=Component Kind|VariantValue=Standard
+ParamDesignator77=Y2
+ParamVariation78=ParameterName=ComponentLink1Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-103053454.pdf?src-supplier=ODG+(Origin+Data+Global)
+ParamDesignator78=Y2
+ParamVariation79=ParameterName=ComponentLink1URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-103053454.pdf?src-supplier=ODG+(Origin+Data+Global)
+ParamDesignator79=Y2
+ParamVariation80=ParameterName=ComponentLink2Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-10672703.pdf?src-supplier=IHS
+ParamDesignator80=Y2
+ParamVariation81=ParameterName=ComponentLink2URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-10672703.pdf?src-supplier=IHS
+ParamDesignator81=Y2
+ParamVariation82=ParameterName=ComponentLink3Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-157440075.pdf?src-supplier=RS+(Formerly+Allied+Electronics)
+ParamDesignator82=Y2
+ParamVariation83=ParameterName=ComponentLink3URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-157440075.pdf?src-supplier=RS+(Formerly+Allied+Electronics)
+ParamDesignator83=Y2
+ParamVariation84=ParameterName=ComponentLink4Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8837364.pdf?src-supplier=Sager+Electronics
+ParamDesignator84=Y2
+ParamVariation85=ParameterName=ComponentLink4URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8837364.pdf?src-supplier=Sager+Electronics
+ParamDesignator85=Y2
+ParamVariation86=ParameterName=ComponentLink5Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8817375.pdf?src-supplier=Sager+Electronics
+ParamDesignator86=Y2
+ParamVariation87=ParameterName=ComponentLink5URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8817375.pdf?src-supplier=Sager+Electronics
+ParamDesignator87=Y2
+ParamVariation88=ParameterName=ComponentLink6Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8699803.pdf?src-supplier=Sager+Electronics
+ParamDesignator88=Y2
+ParamVariation89=ParameterName=ComponentLink6URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8699803.pdf?src-supplier=Sager+Electronics
+ParamDesignator89=Y2
+ParamVariation90=ParameterName=ComponentLink7Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8623263.pdf?src-supplier=Sager+Electronics
+ParamDesignator90=Y2
+ParamVariation91=ParameterName=ComponentLink7URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8623263.pdf?src-supplier=Sager+Electronics
+ParamDesignator91=Y2
+ParamVariation92=ParameterName=ComponentLink8Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8452219.pdf?src-supplier=Sager+Electronics
+ParamDesignator92=Y2
+ParamVariation93=ParameterName=ComponentLink8URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8452219.pdf?src-supplier=Sager+Electronics
+ParamDesignator93=Y2
+ParamVariation94=ParameterName=ComponentLink9Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8330406.pdf?src-supplier=Sager+Electronics
+ParamDesignator94=Y2
+ParamVariation95=ParameterName=ComponentLink9URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-8330406.pdf?src-supplier=Sager+Electronics
+ParamDesignator95=Y2
+ParamVariation96=ParameterName=ComponentLink10Description|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-5320088.pdf?src-supplier=Sager+Electronics
+ParamDesignator96=Y2
+ParamVariation97=ParameterName=ComponentLink10URL|VariantValue=https://datasheet.octopart.com:443/ABM7-10.000MHZ-D2Y-T-Abracon-datasheet-5320088.pdf?src-supplier=Sager+Electronics
+ParamDesignator97=Y2
+ParamVariation98=ParameterName=ComponentLink11Description|VariantValue=https://sigma.octopart.com:443/141159867/technical_drawing/Abracon-ABM7-10.000MHZ-D2Y-T.pdf?src-supplier=Abracon+SCT
+ParamDesignator98=Y2
+ParamVariation99=ParameterName=ComponentLink11URL|VariantValue=https://sigma.octopart.com:443/141159867/technical_drawing/Abracon-ABM7-10.000MHZ-D2Y-T.pdf?src-supplier=Abracon+SCT
+ParamDesignator99=Y2
+ParamVariation100=ParameterName=ComponentLink12Description|VariantValue=http://sigma.octopart.com:80/conflict_mineral_statement/Abracon-company-27.pdf?src-supplier=Compliance+Statements
+ParamDesignator100=Y2
+ParamVariation101=ParameterName=ComponentLink12URL|VariantValue=http://sigma.octopart.com:80/conflict_mineral_statement/Abracon-company-27.pdf?src-supplier=Compliance+Statements
+ParamDesignator101=Y2
+ParamVariation102=ParameterName=Description|VariantValue=Crystal 10MHz ±20ppm (Tol) ±30ppm (Stability) 18pF FUND 80Ohm 2-Pin Mini-CSMD T/R
+ParamDesignator102=Y2
+ParamVariation103=ParameterName=ESR (Equivalent Series Resistance)|VariantValue=60Ω
+ParamDesignator103=Y2
+ParamVariation104=ParameterName=Footprint|VariantValue=ABM7_v1_1_BIG
+ParamDesignator104=Y2
+ParamVariation105=ParameterName=Frequency|VariantValue=10MHz
+ParamDesignator105=Y2
+ParamVariation106=ParameterName=Frequency Stability|VariantValue=30ppm
+ParamDesignator106=Y2
+ParamVariation107=ParameterName=Frequency Tolerance|VariantValue=0.002%
+ParamDesignator107=Y2
+ParamVariation108=ParameterName=Height|VariantValue=1.4mm
+ParamDesignator108=Y2
+ParamVariation109=ParameterName=Ibis Model|VariantValue=
+ParamDesignator109=Y2
+ParamVariation110=ParameterName=Lead Free|VariantValue=Lead Free
+ParamDesignator110=Y2
+ParamVariation111=ParameterName=Length|VariantValue=6mm
+ParamDesignator111=Y2
+ParamVariation112=ParameterName=Library Reference|VariantValue=ABM7-10.000MHZ-D2Y-T
+ParamDesignator112=Y2
+ParamVariation113=ParameterName=Lifecycle Status|VariantValue=Production
+ParamDesignator113=Y2
+ParamVariation114=ParameterName=Load Capacitance|VariantValue=18pF
+ParamDesignator114=Y2
+ParamVariation115=ParameterName=Manufacturer|VariantValue=Abracon
+ParamDesignator115=Y2
+ParamVariation116=ParameterName=Manufacturer Part Number|VariantValue=ABM7-10.000MHZ-D2Y-T
+ParamDesignator116=Y2
+ParamVariation117=ParameterName=Max Operating Temperature|VariantValue=85°C
+ParamDesignator117=Y2
+ParamVariation118=ParameterName=Min Operating Temperature|VariantValue=-40°C
+ParamDesignator118=Y2
+ParamVariation119=ParameterName=Mount|VariantValue=Surface Mount
+ParamDesignator119=Y2
+ParamVariation120=ParameterName=PCB3D|VariantValue=
+ParamDesignator120=Y2
+ParamVariation121=ParameterName=Pin Info|VariantValue=
+ParamDesignator121=Y2
+ParamVariation122=ParameterName=Pricing|VariantValue=1=0.61, 10=0.53, 25=0.5012, 50=0.4806, 100=0.4607, 250=0.43568, 500=0.41766 (USD)
+ParamDesignator122=Y2
+ParamVariation123=ParameterName=REACH SVHC|VariantValue=Yes
+ParamDesignator123=Y2
+ParamVariation124=ParameterName=RoHS|VariantValue=Compliant
+ParamDesignator124=Y2
+ParamVariation125=ParameterName=Schedule B|VariantValue=8541600025, 8541600025
+ParamDesignator125=Y2
+ParamVariation126=ParameterName=Series Resistance|VariantValue=60Ω
+ParamDesignator126=Y2
+ParamVariation127=ParameterName=Signal Integrity|VariantValue=
+ParamDesignator127=Y2
+ParamVariation128=ParameterName=Simulation|VariantValue=
+ParamDesignator128=Y2
+ParamVariation129=ParameterName=Stock|VariantValue=23255
+ParamDesignator129=Y2
+ParamVariation130=ParameterName=Supplier|VariantValue=DigiKey
+ParamDesignator130=Y2
+ParamVariation131=ParameterName=Supplier Part Number|VariantValue=535-9833-1-ND
+ParamDesignator131=Y2
+ParamVariation132=ParameterName=Tolerance|VariantValue=0.002%
+ParamDesignator132=Y2
+ParamVariation133=ParameterName=Width|VariantValue=3.5mm
+ParamDesignator133=Y2
+Variation3=Designator=J3|UniqueId=\MBMEUEMR|Kind=1|AlternatePart=
+Variation4=Designator=R6|UniqueId=\VLAKWJJQ|Kind=1|AlternatePart=
+Variation5=Designator=JP3|UniqueId=\FFOKOPVG|Kind=0|AlternatePart=
+Variation6=Designator=LINK3|UniqueId=\IDQMVOKC|Kind=0|AlternatePart=
+Variation7=Designator=R17|UniqueId=\JQRQYOZD|Kind=1|AlternatePart=
+Variation8=Designator=R18|UniqueId=\ESPPLZIL|Kind=1|AlternatePart=
+ParamVariationCount=133
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\NC Drill\28pins_Project_V1I1_PCB-RoundHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument2]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\NC Drill\28pins_Project_V1I1_PCB-SlotHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\NC Drill\28pins_Project_V1I1_PCB.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GM
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GM3
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GM9
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GM10
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GM11
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument16]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument17]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\NC Drill\28pins_Project_V1I1_PCB.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument18]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Gerber\28pins_Project_V1I1_PCB.REP
+DItemRevisionGUID=
+
+[GeneratedDocument19]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\BOM\28 PINS BOM PURCHASING-Arduino_Uno_28Pins_Project(5V_3V3).xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument20]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\BOM\28 PINS BOM PURCHASING-Arduino_Uno_28Pins_Project(FIXED 5V).xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument21]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\BOM\28 PINS BOM PURCHASING-Arduino_Uno_28Pins_Project.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument22]
+DocumentPath=Project Outputs for Free Documents\BOM\28 PINS BOM PURCHASING-Arduino_Uno_28Pins_Project.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument23]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\BOM\COMPONENT REFRENECE  BOM-Arduino_Uno_28Pins_Project.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument24]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Design Rule Check - 28pins_Project_V1I1_PCB.html
+DItemRevisionGUID=
+
+[GeneratedDocument25]
+DocumentPath=Project Outputs for Arduino_Uno_28Pins_Project\Pick Place\Pick Place for 28pins_Project_V1I1_PCB(FIXED 5V).txt
+DItemRevisionGUID=
+
+[Parameter1]
+Name=Title
+Value=28Pins
+
+[Parameter2]
+Name=NotFitted
+Value=NF
+
+[Configuration1]
+Name=Sources
+ParameterCount=0
+ConstraintFileCount=0
+ReleaseItemId=
+Variant=[No Variations]
+OutputJobsCount=0
+ContentTypeGUID=CB6F2064-E317-11DF-B822-12313F0024A2
+ConfigurationType=Source
+
+[OutputGroup1]
+Name=Netlist Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=CadnetixNetlist
+OutputName1=Cadnetix Netlist
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+OutputType2=CalayNetlist
+OutputName2=Calay Netlist
+OutputDocumentPath2=
+OutputVariantName2=
+OutputDefault2=0
+OutputType3=EDIF
+OutputName3=EDIF for PCB
+OutputDocumentPath3=
+OutputVariantName3=
+OutputDefault3=0
+OutputType4=EESofNetlist
+OutputName4=EESof Netlist
+OutputDocumentPath4=
+OutputVariantName4=
+OutputDefault4=0
+OutputType5=IntergraphNetlist
+OutputName5=Intergraph Netlist
+OutputDocumentPath5=
+OutputVariantName5=
+OutputDefault5=0
+OutputType6=MentorBoardStationNetlist
+OutputName6=Mentor BoardStation Netlist
+OutputDocumentPath6=
+OutputVariantName6=
+OutputDefault6=0
+OutputType7=MultiWire
+OutputName7=MultiWire
+OutputDocumentPath7=
+OutputVariantName7=
+OutputDefault7=0
+OutputType8=OrCadPCB2Netlist
+OutputName8=Orcad/PCB2 Netlist
+OutputDocumentPath8=
+OutputVariantName8=
+OutputDefault8=0
+OutputType9=PADSNetlist
+OutputName9=PADS ASCII Netlist
+OutputDocumentPath9=
+OutputVariantName9=
+OutputDefault9=0
+OutputType10=Pcad
+OutputName10=Pcad for PCB
+OutputDocumentPath10=
+OutputVariantName10=
+OutputDefault10=0
+OutputType11=PCADNetlist
+OutputName11=PCAD Netlist
+OutputDocumentPath11=
+OutputVariantName11=
+OutputDefault11=0
+OutputType12=PCADnltNetlist
+OutputName12=PCADnlt Netlist
+OutputDocumentPath12=
+OutputVariantName12=
+OutputDefault12=0
+OutputType13=Protel2Netlist
+OutputName13=Protel2 Netlist
+OutputDocumentPath13=
+OutputVariantName13=
+OutputDefault13=0
+OutputType14=ProtelNetlist
+OutputName14=Protel
+OutputDocumentPath14=
+OutputVariantName14=
+OutputDefault14=0
+OutputType15=RacalNetlist
+OutputName15=Racal Netlist
+OutputDocumentPath15=
+OutputVariantName15=
+OutputDefault15=0
+OutputType16=RINFNetlist
+OutputName16=RINF Netlist
+OutputDocumentPath16=
+OutputVariantName16=
+OutputDefault16=0
+OutputType17=SciCardsNetlist
+OutputName17=SciCards Netlist
+OutputDocumentPath17=
+OutputVariantName17=
+OutputDefault17=0
+OutputType18=SIMetrixNetlist
+OutputName18=SIMetrix
+OutputDocumentPath18=
+OutputVariantName18=
+OutputDefault18=0
+OutputType19=SIMPLISNetlist
+OutputName19=SIMPLIS
+OutputDocumentPath19=
+OutputVariantName19=
+OutputDefault19=0
+OutputType20=TangoNetlist
+OutputName20=Tango Netlist
+OutputDocumentPath20=
+OutputVariantName20=
+OutputDefault20=0
+OutputType21=TelesisNetlist
+OutputName21=Telesis Netlist
+OutputDocumentPath21=
+OutputVariantName21=
+OutputDefault21=0
+OutputType22=WireListNetlist
+OutputName22=WireList Netlist
+OutputDocumentPath22=
+OutputVariantName22=
+OutputDefault22=0
+OutputType23=XSpiceNetlist
+OutputName23=Mixed Sim Netlist
+OutputDocumentPath23=
+OutputVariantName23=
+OutputDefault23=0
+
+[OutputGroup2]
+Name=Simulator Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=AdvSimNetlist
+OutputName1=Mixed Sim
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+OutputType2=SIMetrixSimulation
+OutputName2=SIMetrix
+OutputDocumentPath2=
+OutputVariantName2=
+OutputDefault2=0
+OutputType3=SIMPLISSimulation
+OutputName3=SIMPLIS
+OutputDocumentPath3=
+OutputVariantName3=
+OutputDefault3=0
+
+[OutputGroup3]
+Name=Documentation Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=Composite
+OutputName1=Composite Drawing
+OutputDocumentPath1=
+OutputVariantName1=[No Variations]
+OutputDefault1=0
+PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType2=Harness Layout Drawing Print
+OutputName2=Harness Layout Drawing Prints
+OutputDocumentPath2=
+OutputVariantName2=
+OutputDefault2=0
+PageOptions2=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType3=Harness Wiring Diagram Print
+OutputName3=Harness Wiring Diagram Prints
+OutputDocumentPath3=
+OutputVariantName3=
+OutputDefault3=0
+PageOptions3=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType4=PCB 3D Print
+OutputName4=PCB 3D Print
+OutputDocumentPath4=
+OutputVariantName4=[No Variations]
+OutputDefault4=0
+PageOptions4=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType5=PCB 3D Video
+OutputName5=PCB 3D Video
+OutputDocumentPath5=
+OutputVariantName5=[No Variations]
+OutputDefault5=0
+PageOptions5=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType6=PCB Print
+OutputName6=PCB Prints
+OutputDocumentPath6=
+OutputVariantName6=[No Variations]
+OutputDefault6=0
+PageOptions6=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType7=PCBDrawing
+OutputName7=Draftsman
+OutputDocumentPath7=
+OutputVariantName7=[No Variations]
+OutputDefault7=0
+PageOptions7=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType8=PCBLIB Print
+OutputName8=PCBLIB Prints
+OutputDocumentPath8=
+OutputVariantName8=[No Variations]
+OutputDefault8=0
+PageOptions8=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType9=PDF3D
+OutputName9=PDF3D
+OutputDocumentPath9=
+OutputVariantName9=[No Variations]
+OutputDefault9=0
+PageOptions9=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType10=PDF3D MBA
+OutputName10=PDF3D MBA
+OutputDocumentPath10=
+OutputVariantName10=
+OutputDefault10=0
+PageOptions10=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType11=Report Print
+OutputName11=Report Prints
+OutputDocumentPath11=
+OutputVariantName11=
+OutputDefault11=0
+PageOptions11=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType12=Schematic Print
+OutputName12=Schematic Prints
+OutputDocumentPath12=
+OutputVariantName12=
+OutputDefault12=0
+PageOptions12=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType13=SimView Print
+OutputName13=SimView Prints
+OutputDocumentPath13=
+OutputVariantName13=
+OutputDefault13=0
+PageOptions13=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+
+[OutputGroup4]
+Name=Assembly Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=Assembly
+OutputName1=Assembly Drawings
+OutputDocumentPath1=
+OutputVariantName1=[No Variations]
+OutputDefault1=0
+PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType2=Pick Place
+OutputName2=Generates pick and place files
+OutputDocumentPath2=
+OutputVariantName2=[No Variations]
+OutputDefault2=0
+OutputType3=Test Points For Assembly
+OutputName3=Test Point Report
+OutputDocumentPath3=
+OutputVariantName3=[No Variations]
+OutputDefault3=0
+
+[OutputGroup5]
+Name=Fabrication Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=Board Stack Report
+OutputName1=Report Board Stack
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType2=CompositeDrill
+OutputName2=Composite Drill Drawing
+OutputDocumentPath2=
+OutputVariantName2=[No Variations]
+OutputDefault2=0
+PageOptions2=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType3=Drill
+OutputName3=Drill Drawing/Guides
+OutputDocumentPath3=
+OutputVariantName3=[No Variations]
+OutputDefault3=0
+PageOptions3=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType4=Final
+OutputName4=Final Artwork Prints
+OutputDocumentPath4=
+OutputVariantName4=[No Variations]
+OutputDefault4=0
+PageOptions4=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType5=Gerber
+OutputName5=Gerber Files
+OutputDocumentPath5=
+OutputVariantName5=[No Variations]
+OutputDefault5=0
+OutputType6=Gerber X2
+OutputName6=Gerber X2 Files
+OutputDocumentPath6=
+OutputVariantName6=[No Variations]
+OutputDefault6=0
+OutputType7=IPC2581
+OutputName7=IPC-2581 Files
+OutputDocumentPath7=
+OutputVariantName7=[No Variations]
+OutputDefault7=0
+OutputType8=Mask
+OutputName8=Solder/Paste Mask Prints
+OutputDocumentPath8=
+OutputVariantName8=[No Variations]
+OutputDefault8=0
+PageOptions8=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType9=NC Drill
+OutputName9=NC Drill Files
+OutputDocumentPath9=
+OutputVariantName9=
+OutputDefault9=0
+OutputType10=ODB
+OutputName10=ODB++ Files
+OutputDocumentPath10=
+OutputVariantName10=[No Variations]
+OutputDefault10=0
+OutputType11=Plane
+OutputName11=Power-Plane Prints
+OutputDocumentPath11=
+OutputVariantName11=[No Variations]
+OutputDefault11=0
+PageOptions11=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType12=Test Points
+OutputName12=Test Point Report
+OutputDocumentPath12=
+OutputVariantName12=
+OutputDefault12=0
+
+[OutputGroup6]
+Name=Report Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=BOM_PartType
+OutputName1=Bill of Materials
+OutputDocumentPath1=
+OutputVariantName1=[No Variations]
+OutputDefault1=0
+PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType2=BOM_ReportCompare
+OutputName2=BOM Compare
+OutputDocumentPath2=
+OutputVariantName2=[No Variations]
+OutputDefault2=0
+PageOptions2=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType3=ComponentCrossReference
+OutputName3=Component Cross Reference Report
+OutputDocumentPath3=
+OutputVariantName3=[No Variations]
+OutputDefault3=0
+OutputType4=Export Comments
+OutputName4=Export Comments
+OutputDocumentPath4=
+OutputVariantName4=[No Variations]
+OutputDefault4=0
+PageOptions4=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType5=Project History
+OutputName5=Project History
+OutputDocumentPath5=
+OutputVariantName5=[No Variations]
+OutputDefault5=0
+PageOptions5=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType6=ReportHierarchy
+OutputName6=Report Project Hierarchy
+OutputDocumentPath6=
+OutputVariantName6=[No Variations]
+OutputDefault6=0
+OutputType7=Script
+OutputName7=Script Output
+OutputDocumentPath7=
+OutputVariantName7=[No Variations]
+OutputDefault7=0
+OutputType8=SimpleBOM
+OutputName8=Simple BOM
+OutputDocumentPath8=
+OutputVariantName8=[No Variations]
+OutputDefault8=0
+OutputType9=SinglePinNetReporter
+OutputName9=Report Single Pin Nets
+OutputDocumentPath9=
+OutputVariantName9=[No Variations]
+OutputDefault9=0
+
+[OutputGroup7]
+Name=Other Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=Text Print
+OutputName1=Text Print
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+
+[OutputGroup8]
+Name=Validation Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=BOM_Violations
+OutputName1=BOM Checks Report
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+OutputType2=Component states check
+OutputName2=Server's components states check
+OutputDocumentPath2=
+OutputVariantName2=
+OutputDefault2=0
+OutputType3=Configuration compliance
+OutputName3=Environment configuration compliance check
+OutputDocumentPath3=
+OutputVariantName3=
+OutputDefault3=0
+OutputType4=Design Rules Check
+OutputName4=Design Rules Check
+OutputDocumentPath4=
+OutputVariantName4=
+OutputDefault4=0
+PageOptions4=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType5=Differences Report
+OutputName5=Differences Report
+OutputDocumentPath5=
+OutputVariantName5=
+OutputDefault5=0
+PageOptions5=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType6=Electrical Rules Check
+OutputName6=Electrical Rules Check
+OutputDocumentPath6=
+OutputVariantName6=
+OutputDefault6=0
+PageOptions6=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+OutputType7=Footprint Comparison Report
+OutputName7=Footprint Comparison Report
+OutputDocumentPath7=
+OutputVariantName7=
+OutputDefault7=0
+
+[OutputGroup9]
+Name=Export Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=AutoCAD dwg/dxf PCB
+OutputName1=AutoCAD dwg/dxf File PCB
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+OutputType2=AutoCAD dwg/dxf Schematic
+OutputName2=AutoCAD dwg/dxf File Schematic
+OutputDocumentPath2=
+OutputVariantName2=
+OutputDefault2=0
+OutputType3=ExportIDF
+OutputName3=Export IDF
+OutputDocumentPath3=
+OutputVariantName3=
+OutputDefault3=0
+OutputType4=ExportPARASOLID
+OutputName4=Export PARASOLID
+OutputDocumentPath4=
+OutputVariantName4=[No Variations]
+OutputDefault4=0
+OutputType5=ExportSTEP
+OutputName5=Export STEP
+OutputDocumentPath5=
+OutputVariantName5=[No Variations]
+OutputDefault5=0
+OutputType6=ExportVRML
+OutputName6=Export VRML
+OutputDocumentPath6=
+OutputVariantName6=[No Variations]
+OutputDefault6=0
+OutputType7=MBAExportPARASOLID
+OutputName7=Export PARASOLID
+OutputDocumentPath7=
+OutputVariantName7=
+OutputDefault7=0
+OutputType8=MBAExportSTEP
+OutputName8=Export STEP
+OutputDocumentPath8=
+OutputVariantName8=
+OutputDefault8=0
+OutputType9=Save As/Export PCB
+OutputName9=Save As/Export PCB
+OutputDocumentPath9=
+OutputVariantName9=
+OutputDefault9=0
+OutputType10=Save As/Export Schematic
+OutputName10=Save As/Export Schematic
+OutputDocumentPath10=
+OutputVariantName10=
+OutputDefault10=0
+OutputType11=Specctra Design PCB
+OutputName11=Specctra Design PCB
+OutputDocumentPath11=
+OutputVariantName11=
+OutputDefault11=0
+OutputType12=Web ReviewOutputName
+OutputName12=Web Review Data
+OutputDocumentPath12=
+OutputVariantName12=
+OutputDefault12=0
+
+[OutputGroup10]
+Name=PostProcess Outputs
+Description=
+TargetPrinter=Microsoft Print to PDF
+PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
+OutputType1=Copy Files
+OutputName1=Copy Files
+OutputDocumentPath1=
+OutputVariantName1=
+OutputDefault1=0
+
+[Modification Levels]
+Type1=1
+Type2=1
+Type3=1
+Type4=1
+Type5=1
+Type6=1
+Type7=1
+Type8=1
+Type9=1
+Type10=1
+Type11=1
+Type12=1
+Type13=1
+Type14=1
+Type15=1
+Type16=1
+Type17=1
+Type18=1
+Type19=1
+Type20=1
+Type21=1
+Type22=1
+Type23=1
+Type24=1
+Type25=1
+Type26=1
+Type27=1
+Type28=1
+Type29=1
+Type30=1
+Type31=1
+Type32=1
+Type33=1
+Type34=1
+Type35=1
+Type36=1
+Type37=1
+Type38=1
+Type39=1
+Type40=1
+Type41=1
+Type42=1
+Type43=1
+Type44=1
+Type45=1
+Type46=1
+Type47=1
+Type48=1
+Type49=1
+Type50=1
+Type51=1
+Type52=1
+Type53=1
+Type54=1
+Type55=1
+Type56=1
+Type57=1
+Type58=1
+Type59=1
+Type60=1
+Type61=1
+Type62=1
+Type63=1
+Type64=1
+Type65=1
+Type66=1
+Type67=1
+Type68=1
+Type69=1
+Type70=1
+Type71=1
+Type72=1
+Type73=1
+Type74=1
+Type75=1
+Type76=1
+Type77=1
+Type78=1
+Type79=1
+Type80=1
+Type81=1
+Type82=1
+Type83=1
+Type84=1
+Type85=1
+Type86=1
+Type87=1
+Type88=1
+Type89=1
+Type90=1
+Type91=1
+Type92=1
+Type93=1
+Type94=1
+Type95=1
+Type96=1
+Type97=1
+Type98=1
+Type99=1
+Type100=1
+Type101=1
+Type102=1
+Type103=1
+Type104=1
+Type105=1
+Type106=1
+Type107=1
+Type108=1
+Type109=1
+Type110=1
+Type111=1
+Type112=1
+Type113=1
+Type114=1
+Type115=1
+Type116=1
+Type117=1
+Type118=1
+Type119=1
+Type120=1
+Type121=1
+Type122=1
+Type123=1
+Type124=1
+Type125=1
+Type126=1
+Type127=1
+Type128=1
+Type129=1
+Type130=1
+Type131=1
+Type132=1
+Type133=1
+Type134=1
+Type135=1
+Type136=1
+Type137=1
+Type138=1
+Type139=1
+Type140=1
+Type141=1
+Type142=1
+Type143=1
+Type144=1
+Type145=1
+Type146=1
+Type147=1
+Type148=1
+Type149=1
+Type150=1
+
+[Difference Levels]
+Type1=1
+Type2=1
+Type3=1
+Type4=1
+Type5=1
+Type6=1
+Type7=1
+Type8=1
+Type9=1
+Type10=1
+Type11=1
+Type12=1
+Type13=1
+Type14=1
+Type15=1
+Type16=1
+Type17=1
+Type18=1
+Type19=1
+Type20=1
+Type21=1
+Type22=1
+Type23=1
+Type24=1
+Type25=1
+Type26=1
+Type27=1
+Type28=1
+Type29=1
+Type30=1
+Type31=1
+Type32=1
+Type33=1
+Type34=1
+Type35=1
+Type36=1
+Type37=1
+Type38=1
+Type39=1
+Type40=1
+Type41=1
+Type42=1
+Type43=1
+Type44=1
+Type45=1
+Type46=1
+Type47=1
+Type48=1
+Type49=1
+Type50=1
+Type51=1
+Type52=1
+Type53=1
+Type54=1
+Type55=1
+Type56=1
+Type57=1
+Type58=1
+Type59=1
+Type60=1
+Type61=1
+Type62=1
+Type63=1
+Type64=1
+Type65=1
+Type66=1
+Type67=1
+Type68=1
+Type69=1
+Type70=1
+Type71=1
+Type72=1
+Type73=1
+Type74=1
+Type75=1
+Type76=1
+Type77=1
+Type78=1
+Type79=1
+Type80=1
+Type81=1
+
+[Electrical Rules Check]
+Type1=1
+Type2=1
+Type3=2
+Type4=1
+Type5=2
+Type6=2
+Type7=0
+Type8=1
+Type9=1
+Type10=1
+Type11=2
+Type12=2
+Type13=2
+Type14=1
+Type15=1
+Type16=1
+Type17=1
+Type18=1
+Type19=1
+Type20=0
+Type21=0
+Type22=0
+Type23=0
+Type24=1
+Type25=2
+Type26=0
+Type27=2
+Type28=1
+Type29=1
+Type30=1
+Type31=1
+Type32=2
+Type33=0
+Type34=2
+Type35=1
+Type36=2
+Type37=1
+Type38=2
+Type39=2
+Type40=2
+Type41=0
+Type42=2
+Type43=1
+Type44=0
+Type45=0
+Type46=0
+Type47=0
+Type48=0
+Type49=0
+Type50=2
+Type51=0
+Type52=0
+Type53=1
+Type54=1
+Type55=1
+Type56=2
+Type57=1
+Type58=1
+Type59=2
+Type60=0
+Type61=0
+Type62=0
+Type63=0
+Type64=0
+Type65=2
+Type66=3
+Type67=2
+Type68=2
+Type69=0
+Type70=2
+Type71=2
+Type72=2
+Type73=2
+Type74=1
+Type75=2
+Type76=1
+Type77=1
+Type78=1
+Type79=1
+Type80=2
+Type81=3
+Type82=3
+Type83=3
+Type84=3
+Type85=3
+Type86=2
+Type87=2
+Type88=2
+Type89=1
+Type90=1
+Type91=3
+Type92=3
+Type93=2
+Type94=2
+Type95=2
+Type96=2
+Type97=2
+Type98=0
+Type99=1
+Type100=2
+Type101=0
+Type102=2
+Type103=2
+Type104=1
+Type105=2
+Type106=2
+Type107=2
+Type108=2
+Type109=1
+Type110=1
+Type111=1
+Type112=1
+Type113=1
+Type114=2
+Type115=2
+Type116=2
+Type117=3
+Type118=3
+Type119=3
+MultiChannelAlternate=0
+AlternateItemFail=3
+Type122=2
+Type123=1
+Type124=1
+Type125=1
+Type126=1
+Type127=1
+Type128=2
+Type129=2
+Type130=2
+Type131=2
+Type132=2
+Type133=2
+Type134=2
+Type135=2
+Type136=2
+Type137=2
+Type138=1
+Type139=1
+Type140=1
+Type141=1
+Type142=1
+Type143=1
+Type144=1
+Type145=1
+Type146=1
+Type147=2
+Type148=2
+Type149=2
+Type150=2
+Type151=2
+Type152=1
+Type153=1
+
+[ERC Connection Matrix]
+L1=NNNNNNNNNNNWNNNWW
+L2=NNWNNNNWWWNWNWNWN
+L3=NWEENEEEENEWNEEWN
+L4=NNENNNWEENNWNENWN
+L5=NNNNNNNNNNNNNNNNN
+L6=NNENNNNEENNWNENWN
+L7=NNEWNNWEENNWNENWN
+L8=NWEENEENEEENNEENN
+L9=NWEENEEEENEWNEEWW
+L10=NWNNNNNENNEWNNEWN
+L11=NNENNNNEEENWNENWN
+L12=WWWWNWWNWWWNWWWNN
+L13=NNNNNNNNNNNWNNNWW
+L14=NWEENEEEENEWNEEWW
+L15=NNENNNNEEENWNENWW
+L16=WWWWNWWNWWWNWWWNW
+L17=WNNNNNNNWNNNWWWWN
+
+[Annotate]
+SortOrder=3
+SortLocation=0
+ReplaceSubparts=0
+MatchParameter1=Comment
+MatchStrictly1=1
+MatchParameter2=Library Reference
+MatchStrictly2=1
+PhysicalNamingFormat=$Component_$RoomName
+GlobalIndexSortOrder=3
+GlobalIndexSortLocation=0
+
+[PrjClassGen]
+CompClassManualEnabled=0
+CompClassManualRoomEnabled=0
+NetClassAutoBusEnabled=1
+NetClassAutoCompEnabled=0
+NetClassAutoNamedHarnessEnabled=0
+NetClassManualEnabled=1
+NetClassSeparateForBusSections=0
+
+[LibraryUpdateOptions]
+SelectedOnly=0
+UpdateVariants=1
+UpdateToLatestRevision=1
+PartTypes=0
+FullReplace=1
+UpdateDesignatorLock=1
+UpdatePartIDLock=1
+PreserveParameterLocations=1
+PreserveParameterVisibility=1
+DoGraphics=1
+DoParameters=1
+DoModels=1
+AddParameters=0
+RemoveParameters=0
+AddModels=1
+RemoveModels=1
+UpdateCurrentModels=1
+
+[DatabaseUpdateOptions]
+SelectedOnly=0
+UpdateVariants=1
+UpdateToLatestRevision=1
+PartTypes=0
+
+[Comparison Options]
+ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions1=Kind=Net Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions2=Kind=Component Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions3=Kind=Rule|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions4=Kind=Differential Pair|MinPercent=50|MinMatch=1|ShowMatch=0|UseName=0|InclAllRules=0
+ComparisonOptions5=Kind=Structure Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+
+[SmartPDF]
+PageOptions=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
+
